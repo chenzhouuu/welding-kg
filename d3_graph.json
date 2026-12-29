@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "color": "#A6CEE3",
+      "id": "proc/135-mag",
+      "type": "Process",
+      "name": "MAG / GMAW (Active Gas)",
+      "iso4063": "135",
+      "power_mode": "CV",
+      "efficiency_eta": 0.8,
+      "shielding_type": "external_active_gas",
+      "source_ref": "ISO 4063; TWI Heat Input FAQ; Intel GMAW scope"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/131-mig",
+      "type": "Process",
+      "name": "MIG / GMAW (Inert Gas)",
+      "iso4063": "131",
+      "power_mode": "CV",
+      "efficiency_eta": 0.8,
+      "shielding_type": "external_inert_gas",
+      "source_ref": "ISO 4063; TWI Heat Input FAQ"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/136-fcaw-g",
+      "type": "Process",
+      "name": "FCAW-G (Gas-Shielded Flux Cored)",
+      "iso4063": "136",
+      "power_mode": "CV",
+      "efficiency_eta": 0.8,
+      "shielding_type": "external_gas_plus_flux",
+      "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/141-gtaw",
+      "type": "Process",
+      "name": "GTAW / TIG",
+      "iso4063": "141",
+      "power_mode": "CC",
+      "efficiency_eta": 0.6,
+      "shielding_type": "external_inert_gas",
+      "source_ref": "ISO 4063; TWI Heat Input FAQ"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/111-smaw",
+      "type": "Process",
+      "name": "SMAW / MMA (Stick)",
+      "iso4063": "111",
+      "power_mode": "CC",
+      "efficiency_eta": 0.8,
+      "shielding_type": "flux_coating",
+      "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/121-saw",
+      "type": "Process",
+      "name": "SAW (Submerged Arc)",
+      "iso4063": "121",
+      "power_mode": "CV_or_CC",
+      "efficiency_eta": 1.0,
+      "shielding_type": "granular_flux",
+      "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+    }
+  ],
+  "links": []
+}
