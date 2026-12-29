@@ -355,6 +355,14 @@
     },
     {
       "color": "#6A3D9A",
+      "id": "std/iso-6520-1",
+      "type": "Standard",
+      "name": "ISO 6520-1",
+      "full_name": "ISO 6520-1:2007 Classification of Geometric Imperfections in Fusion Welding",
+      "source_ref": "ISO 6520-1:2007 Sec. 1"
+    },
+    {
+      "color": "#6A3D9A",
       "id": "std/aws-d1-1",
       "type": "Standard",
       "name": "AWS D1.1",
@@ -507,6 +515,448 @@
       "name": "Magnesium",
       "ferromagnetic": false,
       "source_ref": "Jin 2026"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/imperfection",
+      "type": "Defect",
+      "name": "Imperfection",
+      "source_ref": "ISO 6520-1:2007 Sec. 2.1"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/100-crack",
+      "type": "Defect",
+      "name": "Crack",
+      "iso6520": "100",
+      "source_ref": "ISO 6520-1:2007 100"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/1001-microcrack",
+      "type": "Defect",
+      "name": "Microcrack",
+      "iso6520": "1001",
+      "source_ref": "ISO 6520-1:2007 1001"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/101-longitudinal-crack",
+      "type": "Defect",
+      "name": "Longitudinal Crack",
+      "iso6520": "101",
+      "source_ref": "ISO 6520-1:2007 101"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/102-transverse-crack",
+      "type": "Defect",
+      "name": "Transverse Crack",
+      "iso6520": "102",
+      "source_ref": "ISO 6520-1:2007 102"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/104-crater-crack",
+      "type": "Defect",
+      "name": "Crater Crack",
+      "iso6520": "104",
+      "source_ref": "ISO 6520-1:2007 104"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/200-cavity",
+      "type": "Defect",
+      "name": "Cavity",
+      "iso6520": "200",
+      "source_ref": "ISO 6520-1:2007 200"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/201-gas-cavity",
+      "type": "Defect",
+      "name": "Gas Cavity",
+      "iso6520": "201",
+      "source_ref": "ISO 6520-1:2007 201"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2011-gas-pore",
+      "type": "Defect",
+      "name": "Gas Pore",
+      "iso6520": "2011",
+      "source_ref": "ISO 6520-1:2007 2011"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2012-uniform-porosity",
+      "type": "Defect",
+      "name": "Uniform Porosity",
+      "full_name": "Uniformly Distributed Porosity",
+      "iso6520": "2012",
+      "source_ref": "ISO 6520-1:2007 2012"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2013-clustered-porosity",
+      "type": "Defect",
+      "name": "Clustered Porosity",
+      "iso6520": "2013",
+      "source_ref": "ISO 6520-1:2007 2013"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2014-linear-porosity",
+      "type": "Defect",
+      "name": "Linear Porosity",
+      "iso6520": "2014",
+      "source_ref": "ISO 6520-1:2007 2014"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2016-wormhole",
+      "type": "Defect",
+      "name": "Wormhole",
+      "iso6520": "2016",
+      "source_ref": "ISO 6520-1:2007 2016"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2017-surface-pore",
+      "type": "Defect",
+      "name": "Surface Pore",
+      "iso6520": "2017",
+      "source_ref": "ISO 6520-1:2007 2017"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/202-shrinkage-cavity",
+      "type": "Defect",
+      "name": "Shrinkage Cavity",
+      "iso6520": "202",
+      "source_ref": "ISO 6520-1:2007 202"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2024-crater-pipe",
+      "type": "Defect",
+      "name": "Crater Pipe",
+      "iso6520": "2024",
+      "source_ref": "ISO 6520-1:2007 2024"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/2025-end-crater-pipe",
+      "type": "Defect",
+      "name": "End Crater Pipe",
+      "iso6520": "2025",
+      "source_ref": "ISO 6520-1:2007 2025"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/300-solid-inclusion",
+      "type": "Defect",
+      "name": "Solid Inclusion",
+      "iso6520": "300",
+      "source_ref": "ISO 6520-1:2007 300"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/301-slag-inclusion",
+      "type": "Defect",
+      "name": "Slag Inclusion",
+      "iso6520": "301",
+      "source_ref": "ISO 6520-1:2007 301"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/302-flux-inclusion",
+      "type": "Defect",
+      "name": "Flux Inclusion",
+      "iso6520": "302",
+      "source_ref": "ISO 6520-1:2007 302"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/303-oxide-inclusion",
+      "type": "Defect",
+      "name": "Oxide Inclusion",
+      "iso6520": "303",
+      "source_ref": "ISO 6520-1:2007 303"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/304-metallic-inclusion",
+      "type": "Defect",
+      "name": "Metallic Inclusion",
+      "iso6520": "304",
+      "source_ref": "ISO 6520-1:2007 304"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/3041-tungsten-inclusion",
+      "type": "Defect",
+      "name": "Tungsten Inclusion",
+      "iso6520": "3041",
+      "source_ref": "ISO 6520-1:2007 3041"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/3042-copper-inclusion",
+      "type": "Defect",
+      "name": "Copper Inclusion",
+      "iso6520": "3042",
+      "source_ref": "ISO 6520-1:2007 3042"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/400-fusion-penetration",
+      "type": "Defect",
+      "name": "Fusion & Penetration",
+      "full_name": "Lack of Fusion and Penetration",
+      "iso6520": "400",
+      "source_ref": "ISO 6520-1:2007 400"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/401-lack-of-fusion",
+      "type": "Defect",
+      "name": "Lack of Fusion",
+      "iso6520": "401",
+      "source_ref": "ISO 6520-1:2007 401"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/4011-side-wall-lof",
+      "type": "Defect",
+      "name": "Side-Wall LOF",
+      "full_name": "Lack of Side-Wall Fusion",
+      "iso6520": "4011",
+      "source_ref": "ISO 6520-1:2007 4011"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/4012-inter-run-lof",
+      "type": "Defect",
+      "name": "Inter-Run LOF",
+      "full_name": "Lack of Inter-Run Fusion",
+      "iso6520": "4012",
+      "source_ref": "ISO 6520-1:2007 4012"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/4013-root-lof",
+      "type": "Defect",
+      "name": "Root LOF",
+      "full_name": "Lack of Root Fusion",
+      "iso6520": "4013",
+      "source_ref": "ISO 6520-1:2007 4013"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/402-incomplete-penetration",
+      "type": "Defect",
+      "name": "Incomplete Penetration",
+      "iso6520": "402",
+      "source_ref": "ISO 6520-1:2007 402"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/4021-incomplete-root-penetration",
+      "type": "Defect",
+      "name": "Incomplete Root Penetration",
+      "iso6520": "4021",
+      "source_ref": "ISO 6520-1:2007 4021"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/500-imperfect-shape",
+      "type": "Defect",
+      "name": "Imperfect Shape",
+      "full_name": "Imperfect Shape and Dimensions",
+      "iso6520": "500",
+      "source_ref": "ISO 6520-1:2007 500"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/501-undercut",
+      "type": "Defect",
+      "name": "Undercut",
+      "iso6520": "501",
+      "source_ref": "ISO 6520-1:2007 501"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/5011-continuous-undercut",
+      "type": "Defect",
+      "name": "Continuous Undercut",
+      "iso6520": "5011",
+      "source_ref": "ISO 6520-1:2007 5011"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/5012-intermittent-undercut",
+      "type": "Defect",
+      "name": "Intermittent Undercut",
+      "iso6520": "5012",
+      "source_ref": "ISO 6520-1:2007 5012"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/502-excess-weld-metal",
+      "type": "Defect",
+      "name": "Excess Weld Metal",
+      "iso6520": "502",
+      "source_ref": "ISO 6520-1:2007 502"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/503-excessive-convexity",
+      "type": "Defect",
+      "name": "Excessive Convexity",
+      "iso6520": "503",
+      "source_ref": "ISO 6520-1:2007 503"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/504-excessive-penetration",
+      "type": "Defect",
+      "name": "Excessive Penetration",
+      "iso6520": "504",
+      "source_ref": "ISO 6520-1:2007 504"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/505-incorrect-weld-toe",
+      "type": "Defect",
+      "name": "Incorrect Weld Toe",
+      "iso6520": "505",
+      "source_ref": "ISO 6520-1:2007 505"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/506-overlap",
+      "type": "Defect",
+      "name": "Overlap",
+      "iso6520": "506",
+      "source_ref": "ISO 6520-1:2007 506"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/507-linear-misalignment",
+      "type": "Defect",
+      "name": "Linear Misalignment",
+      "iso6520": "507",
+      "source_ref": "ISO 6520-1:2007 507"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/508-angular-misalignment",
+      "type": "Defect",
+      "name": "Angular Misalignment",
+      "iso6520": "508",
+      "source_ref": "ISO 6520-1:2007 508"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/509-sagging",
+      "type": "Defect",
+      "name": "Sagging",
+      "iso6520": "509",
+      "source_ref": "ISO 6520-1:2007 509"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/510-burn-through",
+      "type": "Defect",
+      "name": "Burn-Through",
+      "iso6520": "510",
+      "source_ref": "ISO 6520-1:2007 510"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/511-incompletely-filled-groove",
+      "type": "Defect",
+      "name": "Underfill",
+      "full_name": "Incompletely Filled Groove",
+      "iso6520": "511",
+      "source_ref": "ISO 6520-1:2007 511"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/512-excessive-asymmetry",
+      "type": "Defect",
+      "name": "Excessive Asymmetry",
+      "full_name": "Excessive Asymmetry of Fillet Weld",
+      "iso6520": "512",
+      "source_ref": "ISO 6520-1:2007 512"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/515-root-concavity",
+      "type": "Defect",
+      "name": "Root Concavity",
+      "iso6520": "515",
+      "source_ref": "ISO 6520-1:2007 515"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/5213-insufficient-throat",
+      "type": "Defect",
+      "name": "Insufficient Throat",
+      "full_name": "Insufficient Throat Thickness",
+      "iso6520": "5213",
+      "source_ref": "ISO 6520-1:2007 5213"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/5214-excessive-throat",
+      "type": "Defect",
+      "name": "Excessive Throat",
+      "full_name": "Excessive Throat Thickness",
+      "iso6520": "5214",
+      "source_ref": "ISO 6520-1:2007 5214"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/600-miscellaneous",
+      "type": "Defect",
+      "name": "Miscellaneous",
+      "full_name": "Miscellaneous Imperfections",
+      "iso6520": "600",
+      "source_ref": "ISO 6520-1:2007 600"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/601-arc-strike",
+      "type": "Defect",
+      "name": "Arc Strike",
+      "iso6520": "601",
+      "source_ref": "ISO 6520-1:2007 601"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/602-spatter",
+      "type": "Defect",
+      "name": "Spatter",
+      "iso6520": "602",
+      "source_ref": "ISO 6520-1:2007 602"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/610-temper-colour",
+      "type": "Defect",
+      "name": "Temper Colour",
+      "iso6520": "610",
+      "source_ref": "ISO 6520-1:2007 610"
+    },
+    {
+      "color": "#E31A1C",
+      "id": "defect/615-slag-residue",
+      "type": "Defect",
+      "name": "Slag Residue",
+      "iso6520": "615",
+      "source_ref": "ISO 6520-1:2007 615"
     }
   ],
   "links": [
@@ -1008,6 +1458,366 @@
     {
       "source": "shield/active-gas",
       "target": "mat/titanium",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/100-crack",
+      "target": "defect/imperfection",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/200-cavity",
+      "target": "defect/imperfection",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/300-solid-inclusion",
+      "target": "defect/imperfection",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/400-fusion-penetration",
+      "target": "defect/imperfection",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/500-imperfect-shape",
+      "target": "defect/imperfection",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/600-miscellaneous",
+      "target": "defect/imperfection",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/1001-microcrack",
+      "target": "defect/100-crack",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/101-longitudinal-crack",
+      "target": "defect/100-crack",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/102-transverse-crack",
+      "target": "defect/100-crack",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/104-crater-crack",
+      "target": "defect/100-crack",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/201-gas-cavity",
+      "target": "defect/200-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/202-shrinkage-cavity",
+      "target": "defect/200-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2011-gas-pore",
+      "target": "defect/201-gas-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2012-uniform-porosity",
+      "target": "defect/201-gas-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2013-clustered-porosity",
+      "target": "defect/201-gas-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2014-linear-porosity",
+      "target": "defect/201-gas-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2016-wormhole",
+      "target": "defect/201-gas-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2017-surface-pore",
+      "target": "defect/201-gas-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2024-crater-pipe",
+      "target": "defect/202-shrinkage-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/2025-end-crater-pipe",
+      "target": "defect/202-shrinkage-cavity",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/301-slag-inclusion",
+      "target": "defect/300-solid-inclusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/302-flux-inclusion",
+      "target": "defect/300-solid-inclusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/303-oxide-inclusion",
+      "target": "defect/300-solid-inclusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/304-metallic-inclusion",
+      "target": "defect/300-solid-inclusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/3041-tungsten-inclusion",
+      "target": "defect/304-metallic-inclusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/3042-copper-inclusion",
+      "target": "defect/304-metallic-inclusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/401-lack-of-fusion",
+      "target": "defect/400-fusion-penetration",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/402-incomplete-penetration",
+      "target": "defect/400-fusion-penetration",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/4011-side-wall-lof",
+      "target": "defect/401-lack-of-fusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/4012-inter-run-lof",
+      "target": "defect/401-lack-of-fusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/4013-root-lof",
+      "target": "defect/401-lack-of-fusion",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/4021-incomplete-root-penetration",
+      "target": "defect/402-incomplete-penetration",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/501-undercut",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/5011-continuous-undercut",
+      "target": "defect/501-undercut",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/5012-intermittent-undercut",
+      "target": "defect/501-undercut",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/502-excess-weld-metal",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/503-excessive-convexity",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/504-excessive-penetration",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/505-incorrect-weld-toe",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/506-overlap",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/507-linear-misalignment",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/508-angular-misalignment",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/509-sagging",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/510-burn-through",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/511-incompletely-filled-groove",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/512-excessive-asymmetry",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/515-root-concavity",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/5213-insufficient-throat",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/5214-excessive-throat",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/601-arc-strike",
+      "target": "defect/600-miscellaneous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/602-spatter",
+      "target": "defect/600-miscellaneous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/610-temper-colour",
+      "target": "defect/600-miscellaneous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "defect/615-slag-residue",
+      "target": "defect/600-miscellaneous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "std/iso-6520-1",
+      "target": "defect/imperfection",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/100-crack",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/200-cavity",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/300-solid-inclusion",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/400-fusion-penetration",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/500-imperfect-shape",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/601-arc-strike",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/602-spatter",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "std/iso-5817",
+      "target": "defect/610-temper-colour",
+      "relationship": "applies_to"
+    },
+    {
+      "source": "defect/301-slag-inclusion",
+      "target": "proc/13-gmaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/301-slag-inclusion",
+      "target": "proc/141-gtaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/615-slag-residue",
+      "target": "proc/13-gmaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/615-slag-residue",
+      "target": "proc/141-gtaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/302-flux-inclusion",
+      "target": "proc/13-gmaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/302-flux-inclusion",
+      "target": "proc/141-gtaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/3041-tungsten-inclusion",
+      "target": "proc/111-smaw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/3041-tungsten-inclusion",
+      "target": "proc/114-fcaw-s",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/3041-tungsten-inclusion",
+      "target": "proc/121-saw",
+      "relationship": "excluded_in"
+    },
+    {
+      "source": "defect/3041-tungsten-inclusion",
+      "target": "proc/13-gas-metal-arc",
       "relationship": "excluded_in"
     }
   ]
