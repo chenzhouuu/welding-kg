@@ -2,16 +2,45 @@
   "nodes": [
     {
       "color": "#A6CEE3",
-      "id": "proc/gmaw",
+      "id": "proc/1-arc-welding",
+      "type": "Process",
+      "name": "Arc Welding",
+      "iso4063": "1",
+      "level": "root",
+      "source_ref": "ISO 4063 Main Group 1"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/13-gmaw",
       "type": "Process",
       "name": "GMAW",
       "full_name": "Gas Metal Arc Welding",
-      "aliases": "MIG (131 inert gas), MAG (135 active gas)",
-      "iso4063": "13 (131/135)",
+      "iso4063": "13",
       "power_mode": "CV",
       "efficiency_eta": 0.8,
+      "electrode": "consumable_solid_wire",
       "shielding_type": "external_gas",
       "source_ref": "ISO 4063 family 13; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/135-mag",
+      "type": "Process",
+      "name": "MAG",
+      "full_name": "Metal Active Gas Welding",
+      "iso4063": "135",
+      "shielding_gas": "active_gas (CO2 or Ar+CO2)",
+      "source_ref": "ISO 4063; Intel GMAW dataset scope"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/131-mig",
+      "type": "Process",
+      "name": "MIG",
+      "full_name": "Metal Inert Gas Welding",
+      "iso4063": "131",
+      "shielding_gas": "inert_gas (Ar or He)",
+      "source_ref": "ISO 4063"
     },
     {
       "color": "#A6CEE3",
@@ -19,16 +48,35 @@
       "type": "Process",
       "name": "FCAW",
       "full_name": "Flux-Cored Arc Welding",
-      "aliases": "Flux-Cored (136 gas-shielded / 114 self-shielded)",
       "iso4063": "136 / 114",
       "power_mode": "CV",
       "efficiency_eta": 0.8,
-      "shielding_type": "flux_core_with_or_without_gas",
-      "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+      "electrode": "consumable_tubular_flux_wire",
+      "source_ref": "TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
     },
     {
       "color": "#A6CEE3",
-      "id": "proc/gtaw",
+      "id": "proc/136-fcaw-g",
+      "type": "Process",
+      "name": "FCAW-G",
+      "full_name": "Gas-Shielded Flux-Cored Arc Welding",
+      "iso4063": "136",
+      "shielding_gas": "external_active_gas_plus_flux",
+      "source_ref": "ISO 4063"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/114-fcaw-s",
+      "type": "Process",
+      "name": "FCAW-S",
+      "full_name": "Self-Shielded Flux-Cored Arc Welding",
+      "iso4063": "114",
+      "shielding_gas": "self_shielded_flux_only",
+      "source_ref": "ISO 4063"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/141-gtaw",
       "type": "Process",
       "name": "GTAW",
       "full_name": "Gas Tungsten Arc Welding",
@@ -36,12 +84,13 @@
       "iso4063": "141",
       "power_mode": "CC",
       "efficiency_eta": 0.6,
+      "electrode": "non_consumable_tungsten",
       "shielding_type": "external_inert_gas",
       "source_ref": "ISO 4063; TWI Heat Input FAQ"
     },
     {
       "color": "#A6CEE3",
-      "id": "proc/smaw",
+      "id": "proc/111-smaw",
       "type": "Process",
       "name": "SMAW",
       "full_name": "Shielded Metal Arc Welding",
@@ -49,22 +98,69 @@
       "iso4063": "111",
       "power_mode": "CC",
       "efficiency_eta": 0.8,
+      "electrode": "flux_coated_rod",
       "shielding_type": "flux_coating",
       "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
     },
     {
       "color": "#A6CEE3",
-      "id": "proc/saw",
+      "id": "proc/121-saw",
       "type": "Process",
       "name": "SAW",
       "full_name": "Submerged Arc Welding",
-      "aliases": "Submerged Arc",
       "iso4063": "121",
       "power_mode": "CV_or_CC",
       "efficiency_eta": 1.0,
+      "electrode": "solid_wire",
       "shielding_type": "granular_flux",
       "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "proc/13-gmaw",
+      "target": "proc/1-arc-welding",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/fcaw",
+      "target": "proc/1-arc-welding",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/141-gtaw",
+      "target": "proc/1-arc-welding",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/111-smaw",
+      "target": "proc/1-arc-welding",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/121-saw",
+      "target": "proc/1-arc-welding",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/135-mag",
+      "target": "proc/13-gmaw",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/131-mig",
+      "target": "proc/13-gmaw",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/136-fcaw-g",
+      "target": "proc/fcaw",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/114-fcaw-s",
+      "target": "proc/fcaw",
+      "relationship": "is_a"
+    }
+  ]
 }
