@@ -10,49 +10,21 @@
     },
     {
       "color": "#A6CEE3",
-      "id": "proc/13-gmaw",
+      "id": "proc/11-flux-metal-arc",
       "type": "Process",
-      "name": "GMAW",
-      "full_name": "Gas Metal Arc Welding",
-      "iso4063": "13",
+      "name": "Gasless Metal Arc Welding",
+      "iso4063": "11",
+      "source_ref": "ISO 4063 Subgroup 11"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/111-smaw",
+      "type": "Process",
+      "name": "SMAW",
+      "full_name": "Shielded Metal Arc Welding",
+      "iso4063": "111",
       "efficiency_eta": 0.8,
-      "source_ref": "ISO 4063 family 13; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
-    },
-    {
-      "color": "#A6CEE3",
-      "id": "proc/135-mag",
-      "type": "Process",
-      "name": "MAG",
-      "full_name": "Metal Active Gas Welding",
-      "iso4063": "135",
-      "source_ref": "ISO 4063; Intel GMAW dataset scope"
-    },
-    {
-      "color": "#A6CEE3",
-      "id": "proc/131-mig",
-      "type": "Process",
-      "name": "MIG",
-      "full_name": "Metal Inert Gas Welding",
-      "iso4063": "131",
-      "source_ref": "ISO 4063"
-    },
-    {
-      "color": "#A6CEE3",
-      "id": "proc/fcaw",
-      "type": "Process",
-      "name": "FCAW",
-      "full_name": "Flux-Cored Arc Welding",
-      "efficiency_eta": 0.8,
-      "source_ref": "TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
-    },
-    {
-      "color": "#A6CEE3",
-      "id": "proc/136-fcaw-g",
-      "type": "Process",
-      "name": "FCAW-G",
-      "full_name": "Tubular Cored Metal Arc Welding with Active Gas Shield",
-      "iso4063": "136",
-      "source_ref": "ISO 4063"
+      "source_ref": "ISO 4063 111; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
     },
     {
       "color": "#A6CEE3",
@@ -61,29 +33,8 @@
       "name": "FCAW-S",
       "full_name": "Self-Shielded Tubular Cored Arc Welding",
       "iso4063": "114",
-      "source_ref": "ISO 4063"
-    },
-    {
-      "color": "#A6CEE3",
-      "id": "proc/141-gtaw",
-      "type": "Process",
-      "name": "GTAW",
-      "full_name": "Gas Tungsten Arc Welding",
-      "aliases": "TIG",
-      "iso4063": "141",
-      "efficiency_eta": 0.6,
-      "source_ref": "ISO 4063; TWI Heat Input FAQ"
-    },
-    {
-      "color": "#A6CEE3",
-      "id": "proc/111-smaw",
-      "type": "Process",
-      "name": "SMAW",
-      "full_name": "Shielded Metal Arc Welding",
-      "aliases": "MMA, Stick Welding",
-      "iso4063": "111",
       "efficiency_eta": 0.8,
-      "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+      "source_ref": "ISO 4063 114; TWI Heat Input FAQ"
     },
     {
       "color": "#A6CEE3",
@@ -93,22 +44,78 @@
       "full_name": "Submerged Arc Welding",
       "iso4063": "121",
       "efficiency_eta": 1.0,
-      "source_ref": "ISO 4063; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+      "source_ref": "ISO 4063 121; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/13-gas-metal-arc",
+      "type": "Process",
+      "name": "Gas-Shielded Metal Arc Welding",
+      "iso4063": "13",
+      "efficiency_eta": 0.8,
+      "source_ref": "ISO 4063 Subgroup 13; TWI Heat Input FAQ"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/13-gmaw",
+      "type": "Process",
+      "name": "GMAW",
+      "full_name": "Gas Metal Arc Welding",
+      "iso4063": "131 / 135",
+      "efficiency_eta": 0.8,
+      "source_ref": "AWS D1.1 Sec. 3.2; TWI Heat Input FAQ"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/135-mag",
+      "type": "Process",
+      "name": "MAG",
+      "full_name": "Metal Active Gas Welding",
+      "iso4063": "135",
+      "source_ref": "ISO 4063 135; Intel dataset process"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/131-mig",
+      "type": "Process",
+      "name": "MIG",
+      "full_name": "Metal Inert Gas Welding",
+      "iso4063": "131",
+      "source_ref": "ISO 4063 131"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/136-fcaw-g",
+      "type": "Process",
+      "name": "FCAW-G",
+      "full_name": "Gas-Shielded Tubular Cored Arc Welding",
+      "iso4063": "136",
+      "source_ref": "ISO 4063 136; TWI Heat Input FAQ; AWS D1.1 Sec. 3.2"
+    },
+    {
+      "color": "#A6CEE3",
+      "id": "proc/141-gtaw",
+      "type": "Process",
+      "name": "GTAW",
+      "full_name": "Gas Tungsten Arc Welding",
+      "iso4063": "141",
+      "efficiency_eta": 0.6,
+      "source_ref": "ISO 4063 141; TWI Heat Input FAQ"
     },
     {
       "color": "#F4D03F",
       "id": "pm/cv",
       "type": "PowerMode",
-      "name": "CV (Constant Voltage)",
-      "control_behavior": "voltage is setpoint; current depends on WFS and CTWD via self-regulating arc",
+      "name": "CV",
+      "full_name": "Constant Voltage",
       "source_ref": "TM 9-237; Tukahirwa 2023"
     },
     {
       "color": "#F4D03F",
       "id": "pm/cc",
       "type": "PowerMode",
-      "name": "CC (Constant Current)",
-      "control_behavior": "current is setpoint; voltage depends on arc length",
+      "name": "CC",
+      "full_name": "Constant Current",
       "source_ref": "TM 9-237; Ghosh 2024"
     },
     {
@@ -122,23 +129,51 @@
       "id": "shield/external-gas",
       "type": "Shielding",
       "name": "External Shielding Gas",
-      "exposure_risk": "susceptible to wind draft (> 5 mph per AWS D1.1 5.12.1), hose leak, or cylinder loss"
+      "source_ref": "AWS D1.1 5.12.1"
     },
     {
       "color": "#B2DF8A",
       "id": "shield/active-gas",
       "type": "Shielding",
-      "name": "Active Gas (CO2 / Ar+CO2)",
-      "chemical_behavior": "oxidizing arc; deeper penetration; higher short-circuit spatter risk under pure CO2",
-      "source_ref": "ISO 4063 135/136; Le 2025"
+      "name": "Active Gas",
+      "source_ref": "ISO 4063 135/136"
+    },
+    {
+      "color": "#B2DF8A",
+      "id": "shield/co2",
+      "type": "Shielding",
+      "name": "CO2",
+      "full_name": "Carbon Dioxide",
+      "source_ref": "Intel dataset; Le 2025"
+    },
+    {
+      "color": "#B2DF8A",
+      "id": "shield/ar-co2",
+      "type": "Shielding",
+      "name": "Ar-CO2 Mix",
+      "full_name": "Argon Carbon Dioxide Mixture",
+      "source_ref": "Tukahirwa 2023"
     },
     {
       "color": "#B2DF8A",
       "id": "shield/inert-gas",
       "type": "Shielding",
-      "name": "Inert Gas (Ar / He)",
-      "chemical_behavior": "non-reactive shielding for aluminium, stainless steel, titanium",
-      "source_ref": "ISO 4063 131/141; Ghosh 2024"
+      "name": "Inert Gas",
+      "source_ref": "ISO 4063 131/141"
+    },
+    {
+      "color": "#B2DF8A",
+      "id": "shield/argon",
+      "type": "Shielding",
+      "name": "Argon",
+      "source_ref": "Ghosh 2024; Szwajka 2024"
+    },
+    {
+      "color": "#B2DF8A",
+      "id": "shield/helium",
+      "type": "Shielding",
+      "name": "Helium",
+      "source_ref": "Ghosh 2024"
     },
     {
       "color": "#B2DF8A",
@@ -151,8 +186,7 @@
       "id": "shield/flux-coating",
       "type": "Shielding",
       "name": "Electrode Flux Coating",
-      "moisture_risk": "hygroscopic coating absorbs moisture if unbaked -> hydrogen porosity / cracking",
-      "source_ref": "TM 9-237; AWS D1.1; QTE Defects"
+      "source_ref": "ISO 4063 111; TM 9-237"
     },
     {
       "color": "#B2DF8A",
@@ -178,31 +212,27 @@
       "color": "#CAB2D6",
       "id": "elec/consumable",
       "type": "Electrode",
-      "name": "Consumable Electrode",
-      "role": "carries arc and supplies filler metal"
+      "name": "Consumable Electrode"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/non-consumable",
       "type": "Electrode",
-      "name": "Non-Consumable Tungsten",
-      "role": "carries arc only; separate filler rod optional; contact with pool causes tungsten inclusion",
-      "source_ref": "ISO 4063 141; QTE Defects"
+      "name": "Tungsten Electrode",
+      "source_ref": "ISO 4063 141"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/solid-wire",
       "type": "Electrode",
-      "name": "Continuous Solid Wire",
-      "feed_mechanism": "mechanized_wire_feeder",
+      "name": "Solid Wire",
       "source_ref": "ISO 4063 121/131/135"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/tubular-wire",
       "type": "Electrode",
-      "name": "Continuous Tubular Flux-Cored Wire",
-      "feed_mechanism": "mechanized_wire_feeder",
+      "name": "Tubular Cored Wire",
       "source_ref": "ISO 4063 114/136"
     },
     {
@@ -210,18 +240,95 @@
       "id": "elec/coated-stick",
       "type": "Electrode",
       "name": "Covered Stick Electrode",
-      "feed_mechanism": "manual_feed",
       "source_ref": "ISO 4063 111"
+    },
+    {
+      "color": "#FDBFBF",
+      "id": "feed/mechanized",
+      "type": "FeedMode",
+      "name": "Mechanized Wire Feed"
+    },
+    {
+      "color": "#FDBFBF",
+      "id": "feed/manual",
+      "type": "FeedMode",
+      "name": "Manual Feed"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/voltage",
+      "type": "Parameter",
+      "name": "Arc Voltage",
+      "symbol": "U",
+      "unit": "V",
+      "source_ref": "TWI Heat Input FAQ"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/current",
+      "type": "Parameter",
+      "name": "Welding Current",
+      "symbol": "I",
+      "unit": "A",
+      "source_ref": "TWI Heat Input FAQ"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/travel-speed",
+      "type": "Parameter",
+      "name": "Travel Speed",
+      "symbol": "v",
+      "unit": "mm/min",
+      "source_ref": "TWI Heat Input FAQ"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/wfs",
+      "type": "Parameter",
+      "name": "Wire-Feed Speed",
+      "symbol": "WFS",
+      "unit": "m/min",
+      "source_ref": "Tukahirwa 2023"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/ctwd",
+      "type": "Parameter",
+      "name": "Contact-Tip-to-Work Distance",
+      "symbol": "CTWD",
+      "unit": "mm",
+      "source_ref": "Tukahirwa 2023"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/arc-length",
+      "type": "Parameter",
+      "name": "Arc Length",
+      "unit": "mm",
+      "source_ref": "TM 9-237"
+    },
+    {
+      "color": "#1ABC9C",
+      "id": "param/gas-flow",
+      "type": "Parameter",
+      "name": "Shielding Gas Flow",
+      "unit": "L/min",
+      "source_ref": "TWI 042; Szwajka 2024"
     }
   ],
   "links": [
     {
-      "source": "proc/13-gmaw",
+      "source": "proc/11-flux-metal-arc",
       "target": "proc/1-arc-welding",
       "relationship": "is_a"
     },
     {
-      "source": "proc/fcaw",
+      "source": "proc/121-saw",
+      "target": "proc/1-arc-welding",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/13-gas-metal-arc",
       "target": "proc/1-arc-welding",
       "relationship": "is_a"
     },
@@ -232,12 +339,22 @@
     },
     {
       "source": "proc/111-smaw",
-      "target": "proc/1-arc-welding",
+      "target": "proc/11-flux-metal-arc",
       "relationship": "is_a"
     },
     {
-      "source": "proc/121-saw",
-      "target": "proc/1-arc-welding",
+      "source": "proc/114-fcaw-s",
+      "target": "proc/11-flux-metal-arc",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/13-gmaw",
+      "target": "proc/13-gas-metal-arc",
+      "relationship": "is_a"
+    },
+    {
+      "source": "proc/136-fcaw-g",
+      "target": "proc/13-gas-metal-arc",
       "relationship": "is_a"
     },
     {
@@ -248,16 +365,6 @@
     {
       "source": "proc/131-mig",
       "target": "proc/13-gmaw",
-      "relationship": "is_a"
-    },
-    {
-      "source": "proc/136-fcaw-g",
-      "target": "proc/fcaw",
-      "relationship": "is_a"
-    },
-    {
-      "source": "proc/114-fcaw-s",
-      "target": "proc/fcaw",
       "relationship": "is_a"
     },
     {
@@ -273,6 +380,26 @@
     {
       "source": "shield/inert-gas",
       "target": "shield/external-gas",
+      "relationship": "is_a"
+    },
+    {
+      "source": "shield/co2",
+      "target": "shield/active-gas",
+      "relationship": "is_a"
+    },
+    {
+      "source": "shield/ar-co2",
+      "target": "shield/active-gas",
+      "relationship": "is_a"
+    },
+    {
+      "source": "shield/argon",
+      "target": "shield/inert-gas",
+      "relationship": "is_a"
+    },
+    {
+      "source": "shield/helium",
+      "target": "shield/inert-gas",
       "relationship": "is_a"
     },
     {
@@ -321,12 +448,12 @@
       "relationship": "is_a"
     },
     {
-      "source": "proc/13-gmaw",
+      "source": "proc/13-gas-metal-arc",
       "target": "pm/cv",
       "relationship": "uses_power_mode"
     },
     {
-      "source": "proc/fcaw",
+      "source": "proc/114-fcaw-s",
       "target": "pm/cv",
       "relationship": "uses_power_mode"
     },
@@ -401,7 +528,12 @@
       "relationship": "uses_electrode"
     },
     {
-      "source": "proc/fcaw",
+      "source": "proc/136-fcaw-g",
+      "target": "elec/tubular-wire",
+      "relationship": "uses_electrode"
+    },
+    {
+      "source": "proc/114-fcaw-s",
       "target": "elec/tubular-wire",
       "relationship": "uses_electrode"
     },
@@ -414,6 +546,81 @@
       "source": "proc/141-gtaw",
       "target": "elec/non-consumable",
       "relationship": "uses_electrode"
+    },
+    {
+      "source": "elec/solid-wire",
+      "target": "feed/mechanized",
+      "relationship": "fed_by"
+    },
+    {
+      "source": "elec/tubular-wire",
+      "target": "feed/mechanized",
+      "relationship": "fed_by"
+    },
+    {
+      "source": "elec/coated-stick",
+      "target": "feed/manual",
+      "relationship": "fed_by"
+    },
+    {
+      "source": "elec/non-consumable",
+      "target": "feed/manual",
+      "relationship": "fed_by"
+    },
+    {
+      "source": "pm/cv",
+      "target": "param/voltage",
+      "relationship": "sets"
+    },
+    {
+      "source": "pm/cc",
+      "target": "param/current",
+      "relationship": "sets"
+    },
+    {
+      "source": "feed/mechanized",
+      "target": "param/wfs",
+      "relationship": "controls"
+    },
+    {
+      "source": "feed/manual",
+      "target": "param/arc-length",
+      "relationship": "adjusts"
+    },
+    {
+      "source": "shield/external-gas",
+      "target": "param/gas-flow",
+      "relationship": "requires_param"
+    },
+    {
+      "source": "proc/1-arc-welding",
+      "target": "param/travel-speed",
+      "relationship": "has_param"
+    },
+    {
+      "source": "proc/13-gas-metal-arc",
+      "target": "param/ctwd",
+      "relationship": "has_param"
+    },
+    {
+      "source": "proc/121-saw",
+      "target": "param/ctwd",
+      "relationship": "has_param"
+    },
+    {
+      "source": "param/wfs",
+      "target": "param/current",
+      "relationship": "couples_in_cv"
+    },
+    {
+      "source": "param/ctwd",
+      "target": "param/current",
+      "relationship": "modulates"
+    },
+    {
+      "source": "param/voltage",
+      "target": "param/arc-length",
+      "relationship": "governs"
     }
   ]
 }
