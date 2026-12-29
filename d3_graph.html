@@ -116,6 +116,8 @@
             "Electrode": "#CAB2D6",
             "FeedMode": "#FDBFBF",
             "Parameter": "#1ABC9C",
+            "Material": "#FB9A99",
+            "Standard": "#6A3D9A",
             "Context": "#B2DF8A",
             "Deviation": "#FDBFBF",
             "RuleGate": "#F4D03F",
@@ -174,8 +176,8 @@
                 .data(graph.links)
                 .enter().append("line")
                 .attr("class", "link")
-                .attr("stroke", d => d.relationship === "excluded_in" ? "#E31A1C" : "#999")
-                .attr("stroke-dasharray", d => d.relationship === "excluded_in" ? "4,3" : null)
+                .attr("stroke", d => (d.relationship === "excluded_in" || d.relationship === "excluded_for") ? "#E31A1C" : "#999")
+                .attr("stroke-dasharray", d => (d.relationship === "excluded_in" || d.relationship === "excluded_for") ? "4,3" : null)
                 .attr("stroke-opacity", 0.65)
                 .attr("stroke-width", 1.2)
                 .attr("marker-end", "url(#end)");

@@ -334,6 +334,179 @@
       "full_name": "Shielding Gas Flow",
       "unit": "L/min",
       "source_ref": "TWI 042; Szwajka 2024"
+    },
+    {
+      "color": "#6A3D9A",
+      "id": "std/iso-5817",
+      "type": "Standard",
+      "name": "ISO 5817",
+      "full_name": "ISO 5817:2023 Quality Levels for Imperfections",
+      "min_thickness_mm": 0.5,
+      "source_ref": "ISO 5817:2023 Sec. 1"
+    },
+    {
+      "color": "#6A3D9A",
+      "id": "std/iso-10042",
+      "type": "Standard",
+      "name": "ISO 10042",
+      "full_name": "ISO 10042:2018 Quality Levels for Aluminium",
+      "min_thickness_mm": 0.5,
+      "source_ref": "ISO 10042:2018"
+    },
+    {
+      "color": "#6A3D9A",
+      "id": "std/aws-d1-1",
+      "type": "Standard",
+      "name": "AWS D1.1",
+      "full_name": "AWS D1.1 Structural Welding Code - Steel",
+      "source_ref": "AWS D1.1:2000"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/base-metal",
+      "type": "Material",
+      "name": "Base Metal",
+      "source_ref": "TM 9-237 Ch. 7"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/ferrous",
+      "type": "Material",
+      "name": "Ferrous",
+      "full_name": "Ferrous Metal",
+      "source_ref": "TM 9-237 Sec. III"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/steel",
+      "type": "Material",
+      "name": "Steel",
+      "source_ref": "ISO 5817:2023 Sec. 1a"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/carbon-steel",
+      "type": "Material",
+      "name": "Carbon Steel",
+      "ferromagnetic": true,
+      "source_ref": "TM 9-237; Tukahirwa 2023"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/low-carbon-steel",
+      "type": "Material",
+      "name": "Low-Carbon Steel",
+      "carbon_pct": "<= 0.25%",
+      "ferromagnetic": true,
+      "source_ref": "TM 9-237 Sec. 7-13"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/medium-carbon-steel",
+      "type": "Material",
+      "name": "Medium-Carbon Steel",
+      "ferromagnetic": true,
+      "source_ref": "TM 9-237 Sec. 7-14"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/high-carbon-steel",
+      "type": "Material",
+      "name": "High-Carbon Steel",
+      "carbon_pct": "> 0.45%",
+      "ferromagnetic": true,
+      "source_ref": "TM 9-237 Sec. 7-15"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/low-alloy-steel",
+      "type": "Material",
+      "name": "Low-Alloy Steel",
+      "ferromagnetic": true,
+      "source_ref": "ISO 5817:2023; AWS D1.1"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/stainless-steel",
+      "type": "Material",
+      "name": "Stainless Steel",
+      "source_ref": "ISO 5817:2023"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/austenitic-ss",
+      "type": "Material",
+      "name": "Austenitic SS",
+      "full_name": "Austenitic Stainless Steel",
+      "ferromagnetic": false,
+      "source_ref": "TM 9-237"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/duplex-ss",
+      "type": "Material",
+      "name": "Duplex SS",
+      "full_name": "Duplex Stainless Steel (1.4462)",
+      "ferromagnetic": true,
+      "source_ref": "Palubicki 2024"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/tool-steel",
+      "type": "Material",
+      "name": "Tool Steel",
+      "carbon_pct": "0.80-1.50%",
+      "ferromagnetic": true,
+      "source_ref": "TM 9-237 Sec. 7-16"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/cast-iron",
+      "type": "Material",
+      "name": "Cast Iron",
+      "ferromagnetic": true,
+      "source_ref": "TM 9-237 Sec. 7-19"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/non-ferrous",
+      "type": "Material",
+      "name": "Non-Ferrous",
+      "full_name": "Non-Ferrous Metal",
+      "ferromagnetic": false,
+      "source_ref": "TM 9-237 Sec. IV"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/aluminium",
+      "type": "Material",
+      "name": "Aluminium",
+      "ferromagnetic": false,
+      "source_ref": "ISO 10042:2018; TM 9-237 Sec. 7-20"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/titanium",
+      "type": "Material",
+      "name": "Titanium",
+      "ferromagnetic": false,
+      "source_ref": "ISO 5817:2023 Sec. 1c; Szwajka 2024"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/nickel-alloy",
+      "type": "Material",
+      "name": "Nickel Alloy",
+      "ferromagnetic": false,
+      "source_ref": "ISO 5817:2023 Sec. 1b"
+    },
+    {
+      "color": "#FB9A99",
+      "id": "mat/magnesium",
+      "type": "Material",
+      "name": "Magnesium",
+      "ferromagnetic": false,
+      "source_ref": "Jin 2026"
     }
   ],
   "links": [
@@ -641,6 +814,201 @@
       "source": "param/voltage",
       "target": "param/arc-length",
       "relationship": "governs"
+    },
+    {
+      "source": "mat/ferrous",
+      "target": "mat/base-metal",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/non-ferrous",
+      "target": "mat/base-metal",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/steel",
+      "target": "mat/ferrous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/cast-iron",
+      "target": "mat/ferrous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/carbon-steel",
+      "target": "mat/steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/low-alloy-steel",
+      "target": "mat/steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/stainless-steel",
+      "target": "mat/steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/tool-steel",
+      "target": "mat/steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/low-carbon-steel",
+      "target": "mat/carbon-steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/medium-carbon-steel",
+      "target": "mat/carbon-steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/high-carbon-steel",
+      "target": "mat/carbon-steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/austenitic-ss",
+      "target": "mat/stainless-steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/duplex-ss",
+      "target": "mat/stainless-steel",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/aluminium",
+      "target": "mat/non-ferrous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/titanium",
+      "target": "mat/non-ferrous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/nickel-alloy",
+      "target": "mat/non-ferrous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/magnesium",
+      "target": "mat/non-ferrous",
+      "relationship": "is_a"
+    },
+    {
+      "source": "mat/steel",
+      "target": "std/iso-5817",
+      "relationship": "governed_by"
+    },
+    {
+      "source": "mat/nickel-alloy",
+      "target": "std/iso-5817",
+      "relationship": "governed_by"
+    },
+    {
+      "source": "mat/titanium",
+      "target": "std/iso-5817",
+      "relationship": "governed_by"
+    },
+    {
+      "source": "mat/aluminium",
+      "target": "std/iso-10042",
+      "relationship": "governed_by"
+    },
+    {
+      "source": "mat/carbon-steel",
+      "target": "std/aws-d1-1",
+      "relationship": "governed_by"
+    },
+    {
+      "source": "mat/low-alloy-steel",
+      "target": "std/aws-d1-1",
+      "relationship": "governed_by"
+    },
+    {
+      "source": "proc/135-mag",
+      "target": "mat/steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/136-fcaw-g",
+      "target": "mat/carbon-steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/136-fcaw-g",
+      "target": "mat/low-alloy-steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/111-smaw",
+      "target": "mat/steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/111-smaw",
+      "target": "mat/cast-iron",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/121-saw",
+      "target": "mat/carbon-steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/121-saw",
+      "target": "mat/low-alloy-steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/131-mig",
+      "target": "mat/aluminium",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/131-mig",
+      "target": "mat/stainless-steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/131-mig",
+      "target": "mat/magnesium",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/141-gtaw",
+      "target": "mat/aluminium",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/141-gtaw",
+      "target": "mat/titanium",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/141-gtaw",
+      "target": "mat/stainless-steel",
+      "relationship": "welds"
+    },
+    {
+      "source": "proc/141-gtaw",
+      "target": "mat/nickel-alloy",
+      "relationship": "welds"
+    },
+    {
+      "source": "shield/active-gas",
+      "target": "mat/aluminium",
+      "relationship": "excluded_for"
+    },
+    {
+      "source": "shield/active-gas",
+      "target": "mat/titanium",
+      "relationship": "excluded_for"
     }
   ]
 }
