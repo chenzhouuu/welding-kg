@@ -643,132 +643,132 @@
     {
       "source": "proc/13-gas-metal-arc",
       "target": "pm/cv",
-      "relationship": "uses_power_mode"
+      "relationship": "uses"
     },
     {
       "source": "proc/114-fcaw-s",
       "target": "pm/cv",
-      "relationship": "uses_power_mode"
+      "relationship": "uses"
     },
     {
       "source": "proc/141-gtaw",
       "target": "pm/cc",
-      "relationship": "uses_power_mode"
+      "relationship": "uses"
     },
     {
       "source": "proc/111-smaw",
       "target": "pm/cc",
-      "relationship": "uses_power_mode"
+      "relationship": "uses"
     },
     {
       "source": "proc/121-saw",
       "target": "pm/cv",
-      "relationship": "uses_power_mode"
+      "relationship": "uses"
     },
     {
       "source": "proc/121-saw",
       "target": "pm/cc",
-      "relationship": "uses_power_mode"
+      "relationship": "uses"
     },
     {
       "source": "proc/135-mag",
       "target": "shield/active-gas",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/131-mig",
       "target": "shield/inert-gas",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/136-fcaw-g",
       "target": "shield/active-gas",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/136-fcaw-g",
       "target": "shield/tubular-flux",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/114-fcaw-s",
       "target": "shield/tubular-flux",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/141-gtaw",
       "target": "shield/inert-gas",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/111-smaw",
       "target": "shield/flux-coating",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/121-saw",
       "target": "shield/granular-flux",
-      "relationship": "uses_shielding"
+      "relationship": "uses"
     },
     {
       "source": "proc/13-gmaw",
       "target": "elec/solid-wire",
-      "relationship": "uses_electrode"
+      "relationship": "uses"
     },
     {
       "source": "proc/121-saw",
       "target": "elec/solid-wire",
-      "relationship": "uses_electrode"
+      "relationship": "uses"
     },
     {
       "source": "proc/136-fcaw-g",
       "target": "elec/tubular-wire",
-      "relationship": "uses_electrode"
+      "relationship": "uses"
     },
     {
       "source": "proc/114-fcaw-s",
       "target": "elec/tubular-wire",
-      "relationship": "uses_electrode"
+      "relationship": "uses"
     },
     {
       "source": "proc/111-smaw",
       "target": "elec/coated-stick",
-      "relationship": "uses_electrode"
+      "relationship": "uses"
     },
     {
       "source": "proc/141-gtaw",
       "target": "elec/non-consumable",
-      "relationship": "uses_electrode"
+      "relationship": "uses"
     },
     {
       "source": "elec/solid-wire",
       "target": "feed/mechanized",
-      "relationship": "fed_by"
+      "relationship": "uses"
     },
     {
       "source": "elec/tubular-wire",
       "target": "feed/mechanized",
-      "relationship": "fed_by"
+      "relationship": "uses"
     },
     {
       "source": "elec/coated-stick",
       "target": "feed/manual",
-      "relationship": "fed_by"
+      "relationship": "uses"
     },
     {
       "source": "elec/non-consumable",
       "target": "feed/manual",
-      "relationship": "fed_by"
+      "relationship": "uses"
     },
     {
       "source": "pm/cv",
       "target": "param/voltage",
-      "relationship": "sets"
+      "relationship": "controls"
     },
     {
       "source": "pm/cc",
       "target": "param/current",
-      "relationship": "sets"
+      "relationship": "controls"
     },
     {
       "source": "feed/mechanized",
@@ -778,42 +778,42 @@
     {
       "source": "feed/manual",
       "target": "param/arc-length",
-      "relationship": "adjusts"
+      "relationship": "controls"
     },
     {
       "source": "shield/external-gas",
       "target": "param/gas-flow",
-      "relationship": "requires_param"
+      "relationship": "uses"
     },
     {
       "source": "proc/1-arc-welding",
       "target": "param/travel-speed",
-      "relationship": "has_param"
+      "relationship": "uses"
     },
     {
       "source": "proc/13-gas-metal-arc",
       "target": "param/ctwd",
-      "relationship": "has_param"
+      "relationship": "uses"
     },
     {
       "source": "proc/121-saw",
       "target": "param/ctwd",
-      "relationship": "has_param"
+      "relationship": "uses"
     },
     {
       "source": "param/wfs",
       "target": "param/current",
-      "relationship": "couples_in_cv"
+      "relationship": "influences"
     },
     {
       "source": "param/ctwd",
       "target": "param/current",
-      "relationship": "modulates"
+      "relationship": "influences"
     },
     {
       "source": "param/voltage",
       "target": "param/arc-length",
-      "relationship": "governs"
+      "relationship": "influences"
     },
     {
       "source": "mat/ferrous",
@@ -901,114 +901,114 @@
       "relationship": "is_a"
     },
     {
-      "source": "mat/steel",
-      "target": "std/iso-5817",
-      "relationship": "governed_by"
+      "source": "std/iso-5817",
+      "target": "mat/steel",
+      "relationship": "applies_to"
     },
     {
-      "source": "mat/nickel-alloy",
-      "target": "std/iso-5817",
-      "relationship": "governed_by"
+      "source": "std/iso-5817",
+      "target": "mat/nickel-alloy",
+      "relationship": "applies_to"
     },
     {
-      "source": "mat/titanium",
-      "target": "std/iso-5817",
-      "relationship": "governed_by"
+      "source": "std/iso-5817",
+      "target": "mat/titanium",
+      "relationship": "applies_to"
     },
     {
-      "source": "mat/aluminium",
-      "target": "std/iso-10042",
-      "relationship": "governed_by"
+      "source": "std/iso-10042",
+      "target": "mat/aluminium",
+      "relationship": "applies_to"
     },
     {
-      "source": "mat/carbon-steel",
-      "target": "std/aws-d1-1",
-      "relationship": "governed_by"
+      "source": "std/aws-d1-1",
+      "target": "mat/carbon-steel",
+      "relationship": "applies_to"
     },
     {
-      "source": "mat/low-alloy-steel",
-      "target": "std/aws-d1-1",
-      "relationship": "governed_by"
+      "source": "std/aws-d1-1",
+      "target": "mat/low-alloy-steel",
+      "relationship": "applies_to"
     },
     {
       "source": "proc/135-mag",
       "target": "mat/steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/136-fcaw-g",
       "target": "mat/carbon-steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/136-fcaw-g",
       "target": "mat/low-alloy-steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/111-smaw",
       "target": "mat/steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/111-smaw",
       "target": "mat/cast-iron",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/121-saw",
       "target": "mat/carbon-steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/121-saw",
       "target": "mat/low-alloy-steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/131-mig",
       "target": "mat/aluminium",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/131-mig",
       "target": "mat/stainless-steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/131-mig",
       "target": "mat/magnesium",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/141-gtaw",
       "target": "mat/aluminium",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/141-gtaw",
       "target": "mat/titanium",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/141-gtaw",
       "target": "mat/stainless-steel",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "proc/141-gtaw",
       "target": "mat/nickel-alloy",
-      "relationship": "welds"
+      "relationship": "applies_to"
     },
     {
       "source": "shield/active-gas",
       "target": "mat/aluminium",
-      "relationship": "excluded_for"
+      "relationship": "excluded_in"
     },
     {
       "source": "shield/active-gas",
       "target": "mat/titanium",
-      "relationship": "excluded_for"
+      "relationship": "excluded_in"
     }
   ]
 }
