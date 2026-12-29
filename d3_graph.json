@@ -12,7 +12,8 @@
       "color": "#A6CEE3",
       "id": "proc/11-flux-metal-arc",
       "type": "Process",
-      "name": "Gasless Metal Arc Welding",
+      "name": "No-Gas Arc",
+      "full_name": "Metal Arc Welding Without Gas Protection",
       "iso4063": "11",
       "source_ref": "ISO 4063 Subgroup 11"
     },
@@ -50,7 +51,8 @@
       "color": "#A6CEE3",
       "id": "proc/13-gas-metal-arc",
       "type": "Process",
-      "name": "Gas-Shielded Metal Arc Welding",
+      "name": "Gas Metal Arc (13)",
+      "full_name": "Gas-Shielded Metal Arc Welding",
       "iso4063": "13",
       "efficiency_eta": 0.8,
       "source_ref": "ISO 4063 Subgroup 13; TWI Heat Input FAQ"
@@ -122,13 +124,15 @@
       "color": "#B2DF8A",
       "id": "shield/shielding",
       "type": "Shielding",
-      "name": "Weld Pool Shielding"
+      "name": "Shielding",
+      "full_name": "Weld Pool Shielding"
     },
     {
       "color": "#B2DF8A",
       "id": "shield/external-gas",
       "type": "Shielding",
-      "name": "External Shielding Gas",
+      "name": "External Gas",
+      "full_name": "External Shielding Gas",
       "source_ref": "AWS D1.1 5.12.1"
     },
     {
@@ -150,7 +154,7 @@
       "color": "#B2DF8A",
       "id": "shield/ar-co2",
       "type": "Shielding",
-      "name": "Ar-CO2 Mix",
+      "name": "Ar-CO2",
       "full_name": "Argon Carbon Dioxide Mixture",
       "source_ref": "Tukahirwa 2023"
     },
@@ -179,46 +183,53 @@
       "color": "#B2DF8A",
       "id": "shield/flux",
       "type": "Shielding",
-      "name": "Flux Shielding"
+      "name": "Flux",
+      "full_name": "Flux Shielding"
     },
     {
       "color": "#B2DF8A",
       "id": "shield/flux-coating",
       "type": "Shielding",
-      "name": "Electrode Flux Coating",
+      "name": "Flux Coating",
+      "full_name": "Electrode Flux Coating",
       "source_ref": "ISO 4063 111; TM 9-237"
     },
     {
       "color": "#B2DF8A",
       "id": "shield/tubular-flux",
       "type": "Shielding",
-      "name": "Tubular Core Flux",
+      "name": "Core Flux",
+      "full_name": "Tubular Core Flux",
       "source_ref": "ISO 4063 114/136"
     },
     {
       "color": "#B2DF8A",
       "id": "shield/granular-flux",
       "type": "Shielding",
-      "name": "Granular Submerged Flux",
+      "name": "Granular Flux",
+      "full_name": "Granular Submerged Flux",
       "source_ref": "ISO 4063 121"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/electrode",
       "type": "Electrode",
-      "name": "Welding Electrode"
+      "name": "Electrode",
+      "full_name": "Welding Electrode"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/consumable",
       "type": "Electrode",
-      "name": "Consumable Electrode"
+      "name": "Consumable",
+      "full_name": "Consumable Electrode"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/non-consumable",
       "type": "Electrode",
-      "name": "Tungsten Electrode",
+      "name": "Tungsten",
+      "full_name": "Non-Consumable Tungsten Electrode",
       "source_ref": "ISO 4063 141"
     },
     {
@@ -232,33 +243,38 @@
       "color": "#CAB2D6",
       "id": "elec/tubular-wire",
       "type": "Electrode",
-      "name": "Tubular Cored Wire",
+      "name": "Cored Wire",
+      "full_name": "Tubular Flux-Cored Wire",
       "source_ref": "ISO 4063 114/136"
     },
     {
       "color": "#CAB2D6",
       "id": "elec/coated-stick",
       "type": "Electrode",
-      "name": "Covered Stick Electrode",
+      "name": "Stick",
+      "full_name": "Covered Stick Electrode",
       "source_ref": "ISO 4063 111"
     },
     {
       "color": "#FDBFBF",
       "id": "feed/mechanized",
       "type": "FeedMode",
-      "name": "Mechanized Wire Feed"
+      "name": "Wire Feed",
+      "full_name": "Mechanized Wire Feed"
     },
     {
       "color": "#FDBFBF",
       "id": "feed/manual",
       "type": "FeedMode",
-      "name": "Manual Feed"
+      "name": "Manual",
+      "full_name": "Manual Feed"
     },
     {
       "color": "#1ABC9C",
       "id": "param/voltage",
       "type": "Parameter",
-      "name": "Arc Voltage",
+      "name": "Voltage",
+      "full_name": "Arc Voltage",
       "symbol": "U",
       "unit": "V",
       "source_ref": "TWI Heat Input FAQ"
@@ -267,7 +283,8 @@
       "color": "#1ABC9C",
       "id": "param/current",
       "type": "Parameter",
-      "name": "Welding Current",
+      "name": "Current",
+      "full_name": "Welding Current",
       "symbol": "I",
       "unit": "A",
       "source_ref": "TWI Heat Input FAQ"
@@ -285,7 +302,8 @@
       "color": "#1ABC9C",
       "id": "param/wfs",
       "type": "Parameter",
-      "name": "Wire-Feed Speed",
+      "name": "WFS",
+      "full_name": "Wire-Feed Speed",
       "symbol": "WFS",
       "unit": "m/min",
       "source_ref": "Tukahirwa 2023"
@@ -294,7 +312,8 @@
       "color": "#1ABC9C",
       "id": "param/ctwd",
       "type": "Parameter",
-      "name": "Contact-Tip-to-Work Distance",
+      "name": "CTWD",
+      "full_name": "Contact-Tip-to-Work Distance",
       "symbol": "CTWD",
       "unit": "mm",
       "source_ref": "Tukahirwa 2023"
@@ -311,7 +330,8 @@
       "color": "#1ABC9C",
       "id": "param/gas-flow",
       "type": "Parameter",
-      "name": "Shielding Gas Flow",
+      "name": "Gas Flow",
+      "full_name": "Shielding Gas Flow",
       "unit": "L/min",
       "source_ref": "TWI 042; Szwajka 2024"
     }
